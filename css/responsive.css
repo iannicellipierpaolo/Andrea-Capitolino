@@ -1,0 +1,715 @@
+/* Adattamenti responsive */
+@media(min-width:1600px) {
+  .portrait {
+    width: 60%;
+    left: 2%;
+    top: -6%;
+  }
+
+  .hero-copy {
+    left: 59%;
+    right: 6%;
+    bottom: 200px;
+  }
+
+}
+
+@media(max-width:1100px) {
+  .container {
+    padding: 0 32px;
+  }
+
+  .header {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .header nav {
+    gap: 18px;
+  }
+
+  .portrait {
+    width: 78%;
+    left: -9%;
+    top: 7%;
+  }
+
+  .hero-copy {
+    left: 56%;
+    right: 4%;
+  }
+
+  .hero-copy p:not(.eyebrow) {
+    font-size: 16px;
+  }
+
+  .hero-bottom {
+    left: 32px;
+    right: 32px;
+  }
+
+  .language-label {
+    gap: 8px;
+    padding-inline: 10px;
+  }
+
+  .artist-copy {
+    gap: 28px;
+  }
+
+  .steps {
+    gap: 10px;
+  }
+
+  .step {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .step-number {
+    font-size: 60px;
+  }
+
+  .step-copy {
+    padding-left: 12px;
+    font-size: 12px;
+  }
+
+  .portfolio-heading {
+    gap: 32px;
+  }
+
+  .faq {
+    gap: 36px;
+  }
+
+  .contact {
+    gap: 32px;
+  }
+
+}
+
+@media(max-width:767px) {
+  body {
+    font-size: 16px;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  h1 {
+    font-size: 38px;
+    letter-spacing: -.025em;
+  }
+
+  h2 {
+    font-size: 36px;
+    line-height: .98;
+    letter-spacing: -.025em;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: .1em;
+    margin-bottom: 14px;
+  }
+
+  .header {
+    height: 88px;
+    padding: 8px 20px;
+    justify-content: space-between;
+  }
+
+  .brand {
+    width: 162px;
+    height: 72px;
+  }
+
+  .header nav {
+    display: none;
+  }
+
+  .menu-trigger {
+    font-size: 30px;
+  }
+
+  .hero {
+    height: 850px;
+    min-height: 850px;
+    max-height: none;
+  }
+
+  .hero-signature {
+    top: 90px;
+    width: 175%;
+    left: -40%;
+  }
+
+  .portrait {
+    width: 150%;
+    left: -25%;
+    top: 84px;
+    max-width: none;
+  }
+
+  .portrait-layer:after {
+    inset: 400px 0 0;
+    background: linear-gradient(0deg,#111112 56%,transparent 100%);
+  }
+
+  .hero-copy {
+    left: 20px;
+    right: 20px;
+    bottom: 110px;
+  }
+
+  .hero-copy p:not(.eyebrow) {
+    font-size: 16px;
+    margin: 16px 0 22px;
+    max-width: 350px;
+  }
+
+  .hero-copy .button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-retino {
+    --retino-opacity: .58;
+    left: auto;
+    right: -18px;
+    width: clamp(215px, 64vw, 330px);
+    bottom: clamp(320px, calc(420px - 17vw), 360px);
+  }
+
+  .hero-bottom {
+    left: 20px;
+    right: 20px;
+    bottom: 28px;
+    font-size: 10px;
+  }
+
+  .hero-bottom>span:nth-child(2) {
+    display: none;
+  }
+
+  .marquee-label {
+    padding: 22px 10px;
+    font-size: 11px;
+    letter-spacing: .18em;
+  }
+
+  .button {
+    font-size: 15px;
+    padding: 14px 20px;
+    min-height: 50px;
+  }
+
+  .section-intro {
+    font-size: 16px;
+    margin: 18px 0 26px;
+  }
+
+  .languages {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    gap: 8px;
+  }
+
+  .language {
+    flex: none!important;
+    display: grid;
+    grid-template-columns: 36% 64%;
+    grid-template-rows: minmax(0, 1fr);
+    height: 96px;
+    transition: height .45s cubic-bezier(.22,1,.36,1);
+  }
+
+  .language.active {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    height: 410px;
+  }
+
+  .language-media,
+  .language[data-language="2"] .language-media {
+    padding: 6px;
+  }
+
+  .language.active .language-media {
+    padding: 10px;
+  }
+
+  .language-label {
+    padding: 16px;
+    gap: 15px;
+    height: 96px;
+  }
+
+  .language-num {
+    font-size: 48px;
+  }
+
+  .language-label strong {
+    font-size: 18px;
+  }
+
+  .language.active .language-label {
+    height: 110px;
+    width: 100%;
+  }
+
+  .language.active .language-label>span {
+    flex: 1;
+  }
+
+  .language-label small {
+    font-size: 13px;
+    margin-top: 8px;
+    padding-top: 7px;
+  }
+
+  .language-controls {
+    margin: 8px 0;
+  }
+
+  .languages+.language-controls+.button {
+    width: 100%;
+  }
+
+  .work-photo {
+    margin: -16px -20px 12px;
+    border-radius: 0;
+  }
+
+  .work-photo-image {
+    height: 350px;
+    object-position: 38% 30%;
+  }
+
+  .work-retino {
+    width: 88%;
+    right: -24%;
+  }
+
+  .artist-copy {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 0;
+  }
+
+  .artist-description {
+    padding-top: 0;
+  }
+
+  .artist-description p {
+    font-size: 17px;
+    margin-bottom: 16px;
+  }
+
+  .artist-description .button {
+    min-width: 240px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    margin-top: 28px;
+    padding-top: 20px;
+    gap: 10px;
+  }
+
+  .step {
+    min-height: 96px;
+    padding: 16px 22px;
+    gap: 22px;
+  }
+
+  .step-number {
+    font-size: 64px;
+    width: 93px;
+  }
+
+  .step-copy {
+    font-size: 14px;
+    padding-left: 20px;
+  }
+
+  .step-copy b {
+    font-size: 17px;
+  }
+
+  .portfolio-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .portfolio-heading>p {
+    border: 0;
+    border-top: 2px solid #fe492a;
+    padding: 16px 0 0;
+    margin: 0;
+    max-width: none;
+  }
+
+  .filters {
+    margin-top: 24px;
+    justify-content: flex-start;
+    gap: 4px;
+    padding: 8px 0;
+  }
+
+  .filters button,.filters a {
+    font-size: 12px;
+    padding: 8px 12px;
+    min-height: 40px;
+  }
+
+  .coverflow {
+    height: 405px;
+    margin: 0 -20px;
+  }
+
+  .gallery-card {
+    top: 32px;
+    height: 350px;
+  }
+
+  .active-caption {
+    height: 54px;
+  }
+
+  .active-caption b {
+    font-size: 21px;
+  }
+
+  .active-caption span {
+    font-size: 11px;
+  }
+
+  .gallery-controls {
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .gallery-counter {
+    font-size: 25px;
+    min-width: 83px;
+  }
+
+  .drag-hint {
+    display: none;
+  }
+
+  .circle {
+    width: 42px;
+    height: 42px;
+    font-size: 25px;
+  }
+
+  .portfolio .button {
+    width: 100%;
+    font-size: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .faq {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .faq-list summary {
+    font-size: 19px;
+    gap: 12px;
+  }
+
+  .faq-list p {
+    font-size: 16px;
+    margin-top: 13px;
+  }
+
+  .faq-list details {
+    padding: 14px 0;
+  }
+
+  .faq-symbol:after {
+    font-size: 30px;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-top: 32px;
+  }
+
+  .contact-actions p {
+    font-size: 17px;
+    margin: 0 0 18px;
+  }
+
+  .contact-actions .button {
+    margin-top: 10px;
+  }
+
+  footer {
+    margin-top: 40px;
+    padding-top: 24px;
+    gap: 24px;
+  }
+
+  footer>div {
+    display: flex;
+    gap: 6px;
+    flex-direction: column;
+  }
+
+  footer>div:first-child {
+    flex: none;
+    width: 100%;
+  }
+
+  footer>div:nth-child(2) {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .closing-retino {
+    width: 80%;
+    height: 55%;
+    opacity: .8;
+  }
+
+  dialog {
+    padding: 54px 24px 28px;
+    max-width: 94vw;
+  }
+
+  .menu-dialog nav {
+    font-size: 36px;
+  }
+
+  .lightbox {
+    padding: 48px 8px 15px;
+  }
+
+  .lightbox img {
+    max-width: 90vw;
+    height: 76svh;
+  }
+
+}
+
+@media(max-width:359px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .header {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-copy {
+    left: 16px;
+    right: 16px;
+  }
+
+  h1 {
+    font-size: 33px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  .hero-copy p:not(.eyebrow) {
+    font-size: 15px;
+  }
+
+  .portrait {
+    width: 165%;
+    left: -32%;
+    top: 84px;
+  }
+
+  .hero-signature {
+    width: 195%;
+    left: -50%;
+  }
+
+  .hero-bottom {
+    left: 16px;
+    right: 16px;
+  }
+
+  .language-label {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .language-label strong {
+    font-size: 16px;
+  }
+
+  .language-num {
+    font-size: 44px;
+  }
+
+  .work-photo {
+    margin-left: -16px;
+    margin-right: -16px;
+  }
+
+  .step-number {
+    font-size: 60px;
+    width: 82px;
+  }
+
+  .step {
+    gap: 16px;
+    padding-left: 20px;
+    padding-right: 16px;
+  }
+
+  .coverflow {
+    margin-left: -16px;
+    margin-right: -16px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,*:before,*:after {
+    animation-duration: .001ms!important;
+    animation-delay: 0ms!important;
+    transition-duration: .001ms!important;
+  }
+
+  .js-motion .portrait,.js-motion .hero-copy>*,.js-motion .reveal {
+    opacity: 1!important;
+    transform: none!important;
+  }
+
+}
+
+/* Navigazione continua sulle sezioni inchiostro e carta. */
+html {
+  scroll-padding-top: 82px;
+}
+
+.header {
+  position: fixed;
+  transition: background-color .18s, color .18s;
+}
+
+.header.scrolled {
+  height: 70px;
+  background: #111112;
+  border-bottom: 1px solid #f0eedf26;
+}
+
+.header.scrolled .brand {
+  height: 56px;
+  width: auto;
+}
+
+.header.on-paper {
+  background: #f0eedf;
+  color: #111112;
+  border-color: #11111226;
+}
+
+.nav-cta {
+  border-color: currentColor;
+}
+
+.header .menu-trigger {
+  color: inherit;
+}
+
+.ivory {
+  background-image: url("../assets/grafica/carta-avorio.svg");
+}
+
+.js-motion:not(.is-ready) .hero-signature {
+  visibility: hidden;
+}
+
+.hero-signature.writing img:first-child {
+  opacity: 0;
+}
+
+.hero-signature.writing img:last-child {
+  position: absolute;
+  inset: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .js-motion.is-ready h1 .line > span,
+  .js-motion h2.in-view .line > span {
+    animation: line-in .65s cubic-bezier(.22, 1, .36, 1) both;
+  }
+
+  .js-motion.is-ready h1 .line > span {
+    animation-delay: 2.05s;
+  }
+
+  .js-motion.is-ready h1 .line:nth-child(2) > span {
+    animation-delay: 2.14s;
+  }
+
+  .js-motion h2.in-view .line:nth-child(2) > span {
+    animation-delay: .09s;
+  }
+}
+
+@keyframes line-in {
+  from {
+    transform: translateY(105%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.gallery-card[hidden] {
+  display: none;
+}
+
+.coverflow:not(.interactive) {
+  height: auto;
+  overflow-x: auto;
+}
+
+.coverflow:not(.interactive) .coverflow-track {
+  position: static;
+  display: flex;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.coverflow:not(.interactive) .gallery-card {
+  position: static;
+  flex: 0 0 min(74vw, 350px);
+}
+
+@media (max-width: 767px) {
+  .header.scrolled {
+    height: 62px;
+  }
+
+  .header.scrolled .brand {
+    height: 48px;
+  }
+}
